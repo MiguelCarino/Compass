@@ -19,6 +19,10 @@ A 12-axis political compass where each answer is how strongly you would push an 
 
 It is labelled "reference only": the placements are broad impressions, not a scientific assessment. Your answers are kept in the page's link and are not sent anywhere. The only thing stored in the browser is whether you last used the 2D or 3D view.
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install.
+
 ## Licensing
 
 **Mine — GNU Affero General Public License v3.0 or later.** Everything in this
