@@ -8,7 +8,7 @@
 
 const I18N = {
     es: {
-        'JavaScript licence information': 'Información de licencias de JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // chart hover labels, PNG export, aria-labels, navbar More
         'More': 'Más',
         'Close': 'Cerrar',
@@ -181,7 +181,7 @@ const I18N = {
         "Paste their link here": "Pega su enlace aquí",
     },
     'pt-BR': {
-        'JavaScript licence information': 'Informações de licença do JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // chart hover labels, PNG export, aria-labels, navbar More
         'More': 'Mais',
         'Close': 'Fechar',
@@ -348,7 +348,7 @@ const I18N = {
         "Paste their link here": "Cole o link aqui",
     },
     ja: {
-        'JavaScript licence information': 'JavaScriptのライセンス情報',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // chart hover labels, PNG export, aria-labels, navbar More
         'More': 'その他',
         'Close': '閉じる',
@@ -515,7 +515,7 @@ const I18N = {
         "Paste their link here": "ここにリンクを貼り付け",
     },
     ru: {
-        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // chart hover labels, PNG export, aria-labels, navbar More
         'More': 'Ещё',
         'Close': 'Закрыть',
